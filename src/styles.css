@@ -1,0 +1,31 @@
+@layer primeui;
+
+@import 'tailwindcss';
+@plugin "@tailwindcss/typography";
+@import 'tailwindcss-primeui';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inclusive Sans Variable', 'Chiron GoRound TC Variable', 'Karla Tamil Upright', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Young Serif', Georgia, "Times New Roman", Times, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+html,
+body {
+  @apply bg-surface-0 dark:bg-surface-900;
+}
