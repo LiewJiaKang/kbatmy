@@ -174,19 +174,19 @@ function Features() {
       title: m.ui_feature_lorem_ipsum(),
       subtitle: m.ui_lorem_ipsum_subtitle(),
       description: m.ui_lorem_ipsum_description(),
-      href: "/feature-1",
+      href: "/",
     },
     {
       title: m.ui_feature_lorem_ipsum(),
       subtitle: m.ui_ut_enim_subtitle(),
       description: m.ui_ut_enim_description(),
-      href: "/feature-2",
+      href: "/",
     },
     {
       title: m.ui_feature_lorem_ipsum(),
       subtitle: m.ui_duis_subtitle(),
       description: m.ui_duis_description(),
-      href: "/feature-3",
+      href: "/",
     },
   ];
 
@@ -231,16 +231,16 @@ function Footer() {
       title: m.ui_platform(),
       links: [
         { label: m.ui_home(), href: "/" },
-        { label: m.ui_features(), href: "/#features" },
-        { label: m.ui_about(), href: "/#about" },
+        { label: m.ui_features(), href: "/" },
+        { label: m.ui_about(), href: "/" },
       ],
     },
     {
       title: m.ui_resources(),
       links: [
-        { label: m.ui_subjects(), href: "/subjects" },
-        { label: m.ui_practice(), href: "/practice" },
-        { label: m.ui_resources(), href: "/resources" },
+        { label: m.ui_subjects(), href: "/" },
+        { label: m.ui_practice(), href: "/" },
+        { label: m.ui_resources(), href: "/" },
       ],
     },
   ];

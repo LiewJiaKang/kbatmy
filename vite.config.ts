@@ -27,6 +27,8 @@ const config = defineConfig({
         enabled: true,
         crawlLinks: true,
         autoStaticPathsDiscovery: true,
+        filter: ({ path }) =>
+          !path.startsWith('/dashboard') && !path.includes('#'),
       },
     }),
     viteReact(),
